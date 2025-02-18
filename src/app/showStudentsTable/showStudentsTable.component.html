@@ -1,0 +1,66 @@
+<p>showStudentsTable works!</p>
+<!-- <div (click)="getList()">push</div> -->
+<table class="table-primary">
+<thead>
+    <th>קוד תלמיד</th>
+    <th>שם תלמיד מלא</th>
+    <th>משפחה</th>
+    <th>משפחה ת.ז</th>
+    <th>שם פרטי</th>
+    <th>שם כינוי</th>
+    <th>תאריך לידה</th>
+    <th>תאריך לידה עברי</th>
+    <th>שם האב</th>
+    <th>שם האם</th>
+    <th>כתובת</th>
+    <th>עיר</th>
+    <th>טלפון</th>
+    <th>נייד אב</th>
+    <th>נייד אם</th>
+    <th>שנה</th>
+    <th>כיתה</th>
+    <th>שם מלמד</th>
+    <th>שם מלמד אחה"צ1</th>
+    <th>שם מלמד אחה"צ2</th>
+    <th>קופ"ח</th>
+    <th>ת.ז תלמיד</th>
+    <th>ת.ז אב</th>
+    <th>ת.ז אם</th>
+    <th>דוא"ל אב</th>
+    <th>דוא"ל אם</th>
+</thead>
+<tbody>
+    <tr *ngFor="let t of list let i=index "[ngClass]="{'zogi':i%2==0}">
+    <td>{{t.T_id}}</td>
+    <td>{{t.T_fullName}}</td>
+    <td>{{t.T_famelyName}}</td>
+    <td>{{t.T_famelyT_Z}}</td>
+    <td>{{t.T_privateName}}</td>
+    <td>{{t.T_nickname}}</td>
+    <td>{{t.T_date_of_birth}}</td>
+    <td>{{t.T_date_of_birth_ebor}}</td>
+    <td>{{t.T_nameFather}}</td>
+    <td>{{t.T_nameMather}}</td>
+    <td>{{t.T_address}}</td>
+    <td>{{t.T_city}}</td>
+    <td>{{t.T_pun}}</td>
+    <td>{{t.T_phonefather}}</td>
+    <td>{{t.T_phoneMather}}</td>
+    <td>{{t.T_year}}</td>
+    <td>{{t.T_class}}</td>
+    <td>{{t.T_teachesName}}</td>
+    <td>{{t.T_teachesAfternon_1}}</td>
+    <td>{{t.T_teachesAfternon_2}}</td>
+    <td>{{t.T_health_fund}}</td>
+    <td>{{t.T_tz}}</td>
+    <td>{{t.T_fatherTZ}}</td>
+    <td>{{t.T_matherTZ}}</td>
+    <td>{{t.T_fatherGmail}}</td>
+    <td>{{t.T_matherGmail}}</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
